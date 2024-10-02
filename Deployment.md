@@ -26,7 +26,7 @@ using winsw (https://github.com/winsw/winsw) , to run it as windows service
 -DOCI_LOG_GROUP_OCID=ocid1.loggroup.oc1.eu-frankfurt-1.amaaaaaah3frkiia5xqgj4blgfbxygmpbj4643ounkh5c4xjuc22tjdoxobq
 
 
-###Enviornment Variables :
+### Environment Variables :
 ````
 INVOICEQ_DB_CONNECTION=localhost:3306;
 INVOICEQ_DB_USERNAME=root;
@@ -63,14 +63,14 @@ NOTIFY_SCHEDULER_ENABLED
 INVOICEQ_ASYNC_REPORTS_PATH
 MUILTI_INVOICES_PATHS    // for default you can use same as invoice path
 ````
-** install new version of the jar , just replace it and make sure it have same name then restart windows service .
+**install new version of the jar , just replace it and make sure it have same name then restart windows service .**
 
-** We are using SSL Termination
+**We are using SSL Termination**
 https://www.ateam-oracle.com/load-balancing-ssl-traffic-in-oci
 * In Sequence Upload the Star , ValidationSecure and the private key 
 * Update listner to use the new certificate
 
-** http trafic forwarded to https
+**http trafic forwarded to https**
 `2 listeners` 
 1. listen to 443 port ,
 2. listen to 80 with rule set that forwards all traffic to https ,  port=443
@@ -90,11 +90,12 @@ In InvoiceQ Home, 3 folders should be created
 Each folder should contain text file with integration target name includes the json body of custom integration fields
 .
 
-## Add the following repository to your settings.xml file in .m2 to use invoiceq-utils -in the repositories tag-: 
-                <repository>
+**Add the following repository to your settings.xml file in .m2 to use invoiceq-utils -in the repositories tag-:**
+<br>
+        ```<repository>
                     <id>github</id>
                     <url>https://maven.pkg.github.com/invoiceq/invoiceq-utils</url>
                     <snapshots>
                         <enabled>true</enabled>
                     </snapshots>
-                </repository>
+                </repository>```
