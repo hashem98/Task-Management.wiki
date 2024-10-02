@@ -90,12 +90,15 @@ In InvoiceQ Home, 3 folders should be created
 Each folder should contain text file with integration target name includes the json body of custom integration fields
 .
 
-**Add the following repository to your settings.xml file in .m2 to use invoiceq-utils -in the repositories tag-:**
-<br>
-        ```<repository>
+- Add the following repository to your settings.xml file in .m2 to use invoiceq-utils -in the repositories tag-:
+
+```
+                <repository>
                     <id>github</id>
                     <url>https://maven.pkg.github.com/invoiceq/invoiceq-utils</url>
                     <snapshots>
                         <enabled>true</enabled>
                     </snapshots>
-                </repository>```
+                </repository>
+```
+ 
