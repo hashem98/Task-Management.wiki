@@ -11,10 +11,10 @@ InvoiceQ would install all needed data on startup using :
             <url>https://jitpack.io</url>
          </repository>
 ```
-#### to create new corporate at any point of time :
+** to create new corporate at any point of time :*
 - you can pass `--sampleEmail=faljabali@invoiceq.com --orgKey=SAPTCO` to the run command , this would create new corporate on startup
 
-## images 
+** images **
 - create pixel.png in attachments folder, this is just single pixel image
 - add invoiceq.png under attachments folder
 - add nologo.png under attachments folder
@@ -22,6 +22,6 @@ InvoiceQ would install all needed data on startup using :
 ## Database connection
 We are using MySql as service by Oracle Cloud which is MySql8 compatabile 
 
-# Release and Deployment
+# Release 
 ## How to build package 
 mvn clean package 
