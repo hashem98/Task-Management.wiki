@@ -63,20 +63,20 @@ NOTIFY_SCHEDULER_ENABLED
 INVOICEQ_ASYNC_REPORTS_PATH
 MUILTI_INVOICES_PATHS    // for default you can use same as invoice path
 ````
-#### install new version of the jar , just replace it and make sure it have same name then restart windows service .
+** install new version of the jar , just replace it and make sure it have same name then restart windows service .
 
-##### We are using SSL Termination
+** We are using SSL Termination
 https://www.ateam-oracle.com/load-balancing-ssl-traffic-in-oci
 * In Sequence Upload the Star , ValidationSecure and the private key 
 * Update listner to use the new certificate
 
-##### http trafic forwarded to https
+** http trafic forwarded to https
 `2 listeners` 
 1. listen to 443 port ,
 2. listen to 80 with rule set that forwards all traffic to https ,  port=443
  
  
-#### Oracle Cloud - Networking 
+### Oracle Cloud - Networking 
 1. From instance -> firewall -> add inbound traffic by port
 2. Oracle Cloud / Load Balancer / Backendsets -> add new backend with health check (http)
 3. Update Oracle Cloud / Load Balancer / path route set
