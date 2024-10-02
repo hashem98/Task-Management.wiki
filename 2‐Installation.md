@@ -21,7 +21,20 @@ InvoiceQ would install all needed data on startup using :
 
 ## Database connection
 We are using MySql as service by Oracle Cloud which is MySql8 compatabile 
+```
+spring.datasource.url= jdbc:sqlserver://${INVOICEQ_DB_CONNECTION};encrypt=true;trustServerCertificate=true;databaseName=${INVOICEQ_DB_NAME}
+spring.datasource.username= ${INVOICEQ_DB_USERNAME}
+spring.datasource.password= ${INVOICEQ_DB_PASSWORD}
+spring.jpa.properties.hibernate.dialect= org.hibernate.dialect.SQLServer2008Dialect
+spring.datasource.cachePrepStmts: true
+spring.datasource.prepStmtCacheSize: 250
+spring.datasource.prepStmtCacheSqlLimit: 2048
+spring.datasource.useServerPrepStmts: true
+spring.jpa.hibernate.ddl-auto = update
+spring.datasource.hikari.maximumPoolSize=${MAX_CONNECTION_POOL}
+spring.datasource.hikari.maximum-pool-size=${MIN_IDLE_CONNECTION}
+```
 
 # Release 
 ## How to build package 
-mvn clean package 
+> $mvn clean package 
