@@ -5,7 +5,4 @@
 ## What Is Portal_Backend ?
 
 
-## What Is Portal_Backend For ?
-
-
 ## What Problem Does Portal_Backend Solve?
